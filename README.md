@@ -22,16 +22,16 @@
 
 Repositórios de terceiros mantidos como referência, fora das pastas dos projetos:
 
-- [muse-skill-video](https://github.com/nofrim/muse-skill-video) — skill de edição de vídeo
-- [blender-mcp](https://github.com/nofrim/blender-mcp) — Blender via MCP
-- [muse-plugins](https://github.com/nofrim/muse-plugins) — plugins de agentes
-- [muse-skill-brag](https://github.com/nofrim/muse-skill-brag)
-- [muse-skill-caveman](https://github.com/nofrim/muse-skill-caveman)
-- [muse-skill-video-research](https://github.com/nofrim/muse-skill-video-research)
-- [muse-skill-critic](https://github.com/nofrim/muse-skill-critic)
-- [muse-skill-design](https://github.com/nofrim/muse-skill-design)
-- [muse-skill-humanize](https://github.com/nofrim/muse-skill-humanize)
-- [muse-skill-video-clips](https://github.com/nofrim/muse-skill-video-clips)
+- [blender-skills](https://github.com/nofrim/blender-skills)
+- [brief2mp4](https://github.com/nofrim/brief2mp4)
+- [cinematic-site-prompt](https://github.com/nofrim/cinematic-site-prompt)
+- [claude-video](https://github.com/nofrim/claude-video)
+- [caveman](https://github.com/nofrim/caveman)
+- [design-md](https://github.com/nofrim/design-md)
+- [humanize](https://github.com/nofrim/humanize)
+- [mcp-for-blender](https://github.com/nofrim/mcp-for-blender)
+- [skills](https://github.com/nofrim/skills)
+- [video-clip-skill](https://github.com/nofrim/video-clip-skill)
 
 ## Regra de segredos
 
